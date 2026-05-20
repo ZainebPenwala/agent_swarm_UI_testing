@@ -1,0 +1,19 @@
+{"kind": "navigate", "ts": 1779179942.6511362, "url": "https://www.calsoftinc.com/", "success": true}
+{"kind": "snapshot", "ts": 1779179948.4768133, "screenshot_path": "runs/fcdf49d0100f/screenshots/impatient_speedrunner/impatient_speedrunner_1779179948212.png", "url": "https://www.calsoftinc.com/"}
+{"kind": "click", "ts": 1779179955.3257747, "ref": "button:Accept", "label": ""}
+{"kind": "snapshot", "ts": 1779179956.434228, "screenshot_path": "runs/fcdf49d0100f/screenshots/impatient_speedrunner/impatient_speedrunner_1779179956149.png", "url": "https://www.calsoftinc.com/"}
+{"kind": "type_text", "ts": 1779179964.408673, "ref": "textbox:Subscribe to our Newsletter*", "text": "qa+tester@example.com"}
+{"kind": "click", "ts": 1779179965.6063044, "ref": "button:Subscribe", "label": ""}
+{"kind": "snapshot", "ts": 1779179969.5770986, "screenshot_path": "runs/fcdf49d0100f/screenshots/impatient_speedrunner/impatient_speedrunner_1779179969379.png", "url": "https://www.calsoftinc.com/"}
+{"kind": "click", "ts": 1779179979.504205, "ref": "button:Subscribe", "label": ""}
+{"kind": "snapshot", "ts": 1779179983.5009615, "screenshot_path": "runs/fcdf49d0100f/screenshots/impatient_speedrunner/impatient_speedrunner_1779179983328.png", "url": "https://www.calsoftinc.com/"}
+{"kind": "click", "ts": 1779179989.063477, "ref": "textbox:Search", "label": ""}
+{"kind": "type_text", "ts": 1779179990.855792, "ref": "textbox:Search", "text": "LLM evaluation"}
+{"kind": "press_key", "ts": 1779179992.9666564, "key": "Enter"}
+{"kind": "snapshot", "ts": 1779180002.909159, "screenshot_path": "runs/fcdf49d0100f/screenshots/impatient_speedrunner/impatient_speedrunner_1779180002704.png", "url": "https://www.calsoftinc.com/search?keyword=LLM%20evaluation"}
+{"kind": "snapshot", "ts": 1779180005.7403133, "screenshot_path": "runs/fcdf49d0100f/screenshots/impatient_speedrunner/impatient_speedrunner_1779180005540.png", "url": "https://www.calsoftinc.com/search?keyword=LLM%20evaluation"}
+{"kind": "error", "ts": 1779180011.9585738, "message": "click(link:Read More Button Icon Button Icon Hover): Locator.click: Timeout 5000ms exceeded.\nCall log:\nwaiting for get_by_role(\"link\", name=\"Read More Button Icon Button Icon Hover\")\n"}
+{"kind": "error", "ts": 1779180020.6456833, "message": "click(link:Read Story): Locator.click: Timeout 5000ms exceeded.\nCall log:\nwaiting for get_by_role(\"link\", name=\"Read Story\")\n"}
+{"kind": "scroll", "ts": 1779180022.7259176, "direction": "down"}
+{"kind": "snapshot", "ts": 1779180025.9182875, "screenshot_path": "runs/fcdf49d0100f/screenshots/impatient_speedrunner/impatient_speedrunner_1779180025803.png", "url": "https://www.calsoftinc.com/search?keyword=LLM%20evaluation"}
+{"kind": "finish", "ts": 1779180025.9184582, "summary": "[auto-finish] Step limit 20 reached. Found 0 bugs, 0 observations."}
